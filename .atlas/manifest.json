@@ -1,0 +1,46 @@
+{
+  "atlas_version": "0.1.0",
+  "cloud_tools": [],
+  "customized_files": {},
+  "guardrails_mode": "off",
+  "guardrails_off_authorization": null,
+  "hook_activation": {
+    "decision": "standard",
+    "hook_managers": [],
+    "preexisting_hooks_path": ""
+  },
+  "human_only_state_ids": [],
+  "human_only_states": [
+    "ready-for-human",
+    "closed"
+  ],
+  "managed_files": {},
+  "managed_sections": {
+    "CLAUDE.md": "guidance",
+    "docs/agents/issue-tracker.md": "tracker",
+    "docs/agents/planning.md": "planning"
+  },
+  "mattpocock_skills_marketplace": "claude-plugins-official",
+  "mattpocock_skills_tested": "1.2.0",
+  "repositories": [
+    {
+      "id": "studio",
+      "path": ".",
+      "protected_branches": [
+        "main"
+      ]
+    }
+  ],
+  "section_provenance": {
+    "CLAUDE.md": "d3715a5c999bd4a5e9fc28356f33b8b60bbefe601366c667981760b22d3e48f8",
+    "docs/agents/issue-tracker.md": "3432129666a74eef0fa7b2562f6921728596c4520f58cf84c3b3342da9d7e1f0",
+    "docs/agents/planning.md": "4cb202cde3b12c85c27b85b724b5788ad7e19e4e4ac86d1091ae28d319c2ba33"
+  },
+  "settings_provenance": {
+    "hooks": {},
+    "permissions": {
+      "ask": [],
+      "deny": []
+    }
+  }
+}
