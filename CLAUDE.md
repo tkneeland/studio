@@ -1,6 +1,8 @@
 # SQL Monkey Studios (studio repo)
 
-The company and hive settings repo: the studio hive's one roster (`accounts/<handle>.conf`) and hive settings (`hive/`). It has no build or test commands. See `README.md`.
+The SQL Monkey Studios company repo. It has no build or test commands. See `README.md`.
+
+This repo is worked by the SQL Monkey Studios hive (Claude Hive); its rules come from the Claude Hive plugin, and its settings live in tkneeland/sqlmonkey-hive.
 
 ## Agent skills
 
