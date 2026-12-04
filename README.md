@@ -1,11 +1,7 @@
 # SQL Monkey Studios
 
-Studio business and the studio hive's shared config.
+Studio business. This repo is worked by the SQL Monkey Studios hive (Claude Hive); its settings live in tkneeland/sqlmonkey-hive.
 
-- `accounts/<handle>.conf`: the studio hive's one roster. Every account can work on any project.
-- `hive/projects.conf`: the project priority stack, top first.
-- `hive/accounts-active.conf`: which accounts are switched in or out of the hive.
-
-The hub app edits `hive/` by commit. The hive scripts read it (derelict epic #424).
+- `accounts/<handle>.conf` and `hive/`: the old hive's roster and settings. Only the hive hub's older pages (studio chat, roster) still read them; the hive itself uses tkneeland/sqlmonkey-hive.
 
 **Never put SSNs, EINs, bank or card numbers in this repo.** A checklist says "EIN obtained ✓", never the EIN.
